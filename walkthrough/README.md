@@ -1,6 +1,6 @@
 # ManyWins walkthrough
 
-> The screenshots show a development build of ManyWins for Windows. The published v1.1.0 release uses earlier menus and controls.
+> This walkthrough covers ManyWins 1.2.0 for Windows. Some controls and menus differ in earlier releases.
 
 Follow the 17 journeys below. The screenshots were captured in ManyWins on Windows using local sample pages, video streams, and sign-in forms.
 
