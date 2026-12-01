@@ -9,6 +9,7 @@ Extract the whole ZIP, open `ManyWins.WinUI.exe`, paste a room URL, and choose *
 | Get help | Where to go |
 | --- | --- |
 | Installation, saved walls, chat, and troubleshooting | [Frequently asked questions](FAQ.md) |
+| 17 Windows journeys with screenshots | [Visual walkthrough (development preview)](https://github.com/gwhitdev/manywins-releases/discussions/1) |
 | Help from other users | [Community Q&A](https://github.com/gwhitdev/manywins-releases/discussions/categories/q-a) |
 | Report a reproducible app problem | [Issues](https://github.com/gwhitdev/manywins-releases/issues) |
 | How the app handles browsing and local data | [Privacy notice](PRIVACY.md) |
