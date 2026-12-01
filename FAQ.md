@@ -2,7 +2,7 @@
 
 ### How do I run ManyWins?
 
-Download the Windows x64 ZIP from Releases and choose **Extract All** in File Explorer. Inside the extracted folder, double-click **ManyWins.WinUI.exe**. The ZIP includes .NET and the Windows App SDK. Web playback uses Microsoft's Edge WebView2 Evergreen Runtime. [Download the release](https://github.com/gwhitdev/manywins-releases/releases/tag/v1.1.0) · [Get WebView2](https://developer.microsoft.com/en-us/microsoft-edge/webview2/)
+Download the Windows x64 ZIP from Releases and choose **Extract All** in File Explorer. Inside the extracted folder, double-click **ManyWins.WinUI.exe**. The ZIP includes .NET and the Windows App SDK. Web playback uses Microsoft's Edge WebView2 Evergreen Runtime. [Download the latest release](https://github.com/gwhitdev/manywins-releases/releases/latest) · [Get WebView2](https://developer.microsoft.com/en-us/microsoft-edge/webview2/)
 
 ### What if double-clicking does nothing?
 
@@ -10,7 +10,7 @@ Try a fresh extraction of the release ZIP into an empty folder. Keep the executa
 
 ### How do I add several streams?
 
-Use **Add tile** for an individual URL. To choose rooms from a directory, enter the directory URL, click **Browse**, turn on **Select links**, select the rooms, and click **Watch selected**. The wall holds up to 16 tiles. A page's own access and playback rules still apply.
+Use **Open tile** on Home for an individual URL. To pick several rooms from a webpage, enter its URL and choose **Browse**, then turn on **Select links** and click the links on the page. Choose **Add to wall** when ready. A wall holds up to 16 tiles. If only some links fit, the rest stay selected.
 
 ### How does chat work?
 
@@ -18,8 +18,8 @@ Click **Chat** on the tile you want to interact with. ManyWins shows the origina
 
 ### How do I reuse a layout or adjust a site?
 
-Choose **Library → Save wall preset** to save the current lineup, then use **Restore** in the Library to reopen it. For site-specific player or chat settings, use **Library → Configure site**. Saved presets can contain the full URL you entered, including query parameters. Keep private links on your own device.
+Choose **Save wall** beside the wall name or press **Ctrl+S**. Reopen it from **Saved walls** on Home or in Settings. For site-specific player or chat settings, use **Settings → Sites → Configure site**. Saved walls can contain the full URL you entered, including query parameters. Keep private links on your own device.
 
 ### Where can I get help?
 
-Ask a usage question in [Community Q&A](https://github.com/gwhitdev/manywins-releases/discussions/categories/q-a) or report a bug in [Issues](https://github.com/gwhitdev/manywins-releases/issues). To review local storage and deletion options, see the [privacy notice](PRIVACY.md).
+See the [visual walkthrough](https://github.com/gwhitdev/manywins-releases/discussions/1) for illustrated steps. Ask a usage question in [Community Q&A](https://github.com/gwhitdev/manywins-releases/discussions/categories/q-a) or report a bug in [Issues](https://github.com/gwhitdev/manywins-releases/issues). To review local storage and deletion options, see the [privacy notice](PRIVACY.md).

@@ -2,14 +2,14 @@
 
 Watch up to 16 live pages or streams together. ManyWins opens the addresses you choose in a fitted grid and lets you bring one room's chat and controls into view.
 
-**[Download ManyWins 1.1.0 for Windows x64](https://github.com/gwhitdev/manywins-releases/releases/download/v1.1.0/ManyWins-win-x64-v1.1.0.zip)**
+**[Download ManyWins 1.2.0 for Windows x64](https://github.com/gwhitdev/manywins-releases/releases/download/v1.2.0/ManyWins-win-x64-v1.2.0.zip)**
 
-Extract the whole ZIP, open `ManyWins.WinUI.exe`, paste a room URL, and choose **Add tile**. You can browse a directory with **Browse → Select links → Watch selected**.
+Extract the whole ZIP and open `ManyWins.WinUI.exe`. From **Home**, paste a room URL and choose **Open tile**. To pick several links from a webpage, use **Browse → Select links → Add to wall**.
 
 | Get help | Where to go |
 | --- | --- |
 | Installation, saved walls, chat, and troubleshooting | [Frequently asked questions](FAQ.md) |
-| 17 Windows journeys with screenshots | [Visual walkthrough (development preview)](https://github.com/gwhitdev/manywins-releases/discussions/1) |
+| 17 Windows journeys with screenshots | [Visual walkthrough](https://github.com/gwhitdev/manywins-releases/discussions/1) |
 | Help from other users | [Community Q&A](https://github.com/gwhitdev/manywins-releases/discussions/categories/q-a) |
 | Report a reproducible app problem | [Issues](https://github.com/gwhitdev/manywins-releases/issues) |
 | How the app handles browsing and local data | [Privacy notice](PRIVACY.md) |
