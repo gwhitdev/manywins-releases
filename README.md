@@ -2,9 +2,9 @@
 
 Watch up to 16 live pages or streams together. ManyWins opens the addresses you choose in a fitted grid and lets you bring one room's chat and controls into view.
 
-**[Download ManyWins 1.2.0 for Windows x64](https://github.com/gwhitdev/manywins-releases/releases/download/v1.2.0/ManyWins-win-x64-v1.2.0.zip)**
+**[Download the latest ManyWins MSI for Windows x64](https://github.com/gwhitdev/manywins-releases/releases/latest)**
 
-Extract the whole ZIP and open `ManyWins.WinUI.exe`. From **Home**, paste a room URL and choose **Open tile**. To pick several links from a webpage, use **Browse → Select links → Add to wall**.
+Run the MSI and choose **Upgrade** if setup detects an earlier MSI installation. The GitHub MSI is unsigned. Check its SHA-256 against the file provided in the release before running it. From **Home**, paste a room URL and choose **Open tile**. To pick several links from a webpage, use **Browse → Select links → Add to wall**.
 
 | Get help | Where to go |
 | --- | --- |
