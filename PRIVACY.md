@@ -1,25 +1,35 @@
 # ManyWins privacy notice
 
-Effective 1 December 2026. This notice covers the ManyWins 1.1.0 WinUI desktop release for Windows and its GitHub support pages. The publisher is [gwhitdev](https://github.com/gwhitdev).
+Updated 2 December 2026. This notice covers the ManyWins desktop app for Windows, the GitHub downloads, and the Microsoft Store edition if released. The publisher is [gwhitdev](https://github.com/gwhitdev).
 
-## When you open a page or use chat
+## Websites, streams, and sign-in
 
-ManyWins loads the addresses you choose using Microsoft Edge WebView2. The website and services it loads receive the requests needed to display the page or stream. They can receive your IP address, browser information, and cookies for their site. When you sign in, post a chat message, or use a room control, the provider processes the information you submit under its own privacy policy. Opening a configured standalone chat also connects to that chat provider.
+ManyWins opens the addresses you choose in Microsoft Edge WebView2. Those websites and their embedded services can receive your IP address, browser information, and their own cookies. When you sign in, verify your age, use chat, or interact with a stream, the website handles the information you provide under its own privacy policy. The publisher does not receive your sign-in details, age-verification submissions, or chat messages through ManyWins.
 
-The directory and tiles share a local browser profile so your sign-in can carry across rooms on the same service. To fit a player or show chat, ManyWins examines elements of the open page on your device. The WinUI release has no publisher-operated chat archive and sends no app-usage check-ins to the publisher's telemetry service.
+The Browse view and wall tiles share a local WebView2 profile so you can stay signed in to the same site. ManyWins examines the open page on your PC to fit players and show the site's controls. [Microsoft WebView2 data folders](https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/user-data-folder)
 
-## What is saved on your device
+## What stays on your PC
 
-Favorites, wall presets, and site profiles can store page addresses, titles, layout or audio preferences, and the settings used to recognize a site's player and chat. A saved address may contain private room identifiers or access tokens. These settings are local JSON files readable by anyone with access to the folder. WebView2 manages browser data such as cookies, permissions, and cached pages in its own profile. [Microsoft's WebView2 data-folder documentation](https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/user-data-folder)
+Bookmarks, saved walls, and site profiles can contain page addresses, titles, and your settings. A saved address can include a private room identifier or access token. Keep saved files private. When you export a wall, ManyWins shows the addresses the file will contain. Review the list and share the file only with people you choose.
 
-## Your choices
+ManyWins can save small screenshots of saved sites and walls on your PC. In **Settings → Previews**, turn off **Show local thumbnail previews** to hide them and stop saving new ones. To remove the existing images, close ManyWins and delete the **Thumbnails** folder in the app data directory.
 
-In the portable ZIP release, look for `UserData` beside `ManyWins.WinUI.exe`. If you set `MANY_WINS_DATA_DIR`, use that directory instead. You can inspect saved settings there. To clear an entire group of settings, close ManyWins and remove its corresponding file: `favorites.json`, `presets.json`, or `site-profiles.json`. Close the app and remove only its `WebView2Profile` folder to clear its saved browser sessions. This signs you out of sites in ManyWins. Quick Hide mutes and minimizes the app; saved data remains on disk.
+Recent diagnostic logs are stored in the **Logs** folder on your PC. Logs record app events, timestamps, status codes, and performance counters. They do not include browsing URLs, credentials, cookies, chat messages, or page contents. ManyWins rotates these files and keeps up to 5 MiB. Close ManyWins before deleting them.
 
-To delete a message or account held by a streaming service, use that provider's controls or contact the provider. Clearing your local profile removes the copy held on your device.
+## Optional app check-ins and feedback
 
-## Downloads and community support
+The GitHub v1.2.7 WinUI release does not send publisher usage check-ins. If your build shows **Settings → Diagnostics → Send anonymous usage data**, that setting controls installation check-ins. When enabled, ManyWins sends a random installation ID, its app version, your Windows version, the install type, and the total number of wall launches to the publisher's Cloudflare-hosted service. The service keeps the installation record and daily activity counts so the publisher can see usage and version adoption. Cloudflare receives network information needed to handle the request. ManyWins does not include your IP address in the stored check-in record or send room links, chat, passwords, or cookies in these installation check-ins. Turning the setting off stops future check-ins. [Cloudflare privacy policy](https://www.cloudflare.com/privacypolicy/)
 
-GitHub hosts the releases, issues, FAQs, privacy notice, and discussions. Visiting those pages or downloading the app connects you to GitHub. If you post, GitHub associates the post with your account and makes its content visible to other users. [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
+If your build offers **Send feedback**, ManyWins sends the title and description you enter, the app version, and a random submission ID when you select **Send**. The feedback service submits your text to the publisher's private GitHub issue tracker and keeps a short-lived delivery receipt to handle retries. It does not attach diagnostic logs or browsing history. Leave passwords, private room addresses, chat text, and other personal details out of your report.
 
-For a question about this notice, contact the maintainer through [ManyWins support](https://github.com/gwhitdev/manywins-releases/issues). For a matter involving personal information, post only a request for a private contact route. Keep private addresses, credentials, chat messages, and other identifying details out of public issues.
+## Finding and clearing local data
+
+For the GitHub MSI or a portable build, look for **UserData** beside **ManyWins.WinUI.exe**. A Microsoft Store MSIX uses the **ManyWins** folder under **%LocalAppData%** by default. If you set **MANY_WINS_DATA_DIR**, use that directory instead.
+
+To clear saved sessions, close ManyWins and remove its **WebView2Profile** folder. This signs you out of sites in ManyWins and removes the browser data held in that folder. To clear saved items, use their in-app management controls or remove the relevant data files with ManyWins closed. To delete data held by a website, use its own controls or contact the website.
+
+## Downloads, support, and privacy requests
+
+GitHub processes visits, downloads, and posts on the GitHub release and support pages. GitHub issues and discussions in the public release repository are visible to others. Microsoft processes Microsoft Store visits, downloads, and purchases under its own privacy statement. [GitHub privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) · [Microsoft privacy statement](https://www.microsoft.com/en-us/privacy/privacystatement)
+
+For a privacy question or to ask about access to or deletion of data the publisher holds, [contact ManyWins support](https://github.com/gwhitdev/manywins-releases/issues). In a public issue, ask for a private contact route and share your details only through that private route.
