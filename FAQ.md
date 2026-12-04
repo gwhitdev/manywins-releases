@@ -1,16 +1,22 @@
 # Frequently asked questions
 
-### How do I run ManyWins?
+### How do I install or update ManyWins?
 
-Download the Windows x64 ZIP from Releases and choose **Extract All** in File Explorer. Inside the extracted folder, double-click **ManyWins.WinUI.exe**. The ZIP includes .NET and the Windows App SDK. Web playback uses Microsoft's Edge WebView2 Evergreen Runtime. [Download the latest release](https://github.com/gwhitdev/manywins-releases/releases/latest) · [Get WebView2](https://developer.microsoft.com/en-us/microsoft-edge/webview2/)
+Download the Windows x64 MSI from the latest GitHub release and check it against the attached SHA-256 file. Run the MSI and choose **Upgrade** if setup detects an earlier MSI installation. Setup installs Microsoft Edge WebView2 Evergreen if required. That download needs internet access. [Latest GitHub release](https://github.com/gwhitdev/manywins-releases/releases/latest)
 
-### What if double-clicking does nothing?
+For an existing GitHub MSI installation, you can also go to **Settings → About** and check the **Stable** channel. Microsoft Store installations receive updates through the Store.
 
-Try a fresh extraction of the release ZIP into an empty folder. Keep the executable beside its DLLs, `App.xbf`, `MainWindow.xbf`, and `ManyWins.WinUI.pri`. A shortcut should point to the executable in that folder. You can try this without disturbing an existing portable profile. If it still fails, include the app version and the faulting module from Windows Event Viewer → Windows Logs → Application in a bug report.
+### What if the MSI or the app will not open?
+
+Check that Windows is x64 and the downloaded file ends in `.msi`. If ManyWins is already installed through the MSI, rerun the same version and choose **Reinstall** to repair the app files. If the app still fails to open, include the ManyWins version, Windows version, and any faulting module shown under **Windows Logs → Application** in Event Viewer when filing a report.
 
 ### How do I add several streams?
 
 Use **Open tile** on Home for an individual URL. To pick several rooms from a webpage, enter its URL and choose **Browse**, then turn on **Select links** and click the links on the page. Choose **Add to wall** when ready. A wall holds up to 16 tiles. If only some links fit, the rest stay selected.
+
+### What is the difference between Fit and Crop?
+
+**Fit player** brings a room’s player forward inside its tile. **Layout → Crop to stream** hides the surrounding pages across the wall. With **Automatic grid**, portrait and landscape players keep their proportions as you resize. **Show full room** restores a tile’s original page for sign-in or site controls. [Current screenshots](README.md#manywins-1223-in-action)
 
 ### How does chat work?
 
