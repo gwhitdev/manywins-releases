@@ -1,6 +1,6 @@
 # ManyWins privacy notice
 
-Updated 5 December 2026. This notice covers the ManyWins desktop app for Windows, including the GitHub downloads and the Microsoft Store edition. The publisher is [gwhitdev](https://github.com/gwhitdev).
+Updated 6 December 2026. This notice covers the ManyWins desktop app for Windows, including the GitHub downloads and the Microsoft Store edition. The publisher is [gwhitdev](https://github.com/gwhitdev).
 
 ## Websites, streams, and sign-in
 
@@ -15,6 +15,14 @@ Bookmarks, saved walls, and site profiles can contain page addresses, titles, an
 ManyWins can save small screenshots of saved sites and walls on your PC. In **Settings → Previews**, turn off **Show local thumbnail previews** to hide them and stop saving new ones. To remove the existing images, close ManyWins and delete the **Thumbnails** folder in the app data directory.
 
 Recent diagnostic logs are stored in the **Logs** folder on your PC. Logs record app events, timestamps, status codes, and performance counters. They do not include browsing URLs, credentials, cookies, chat messages, or page contents. ManyWins rotates these files and keeps up to 5 MiB. Close ManyWins before deleting them. ManyWins keeps diagnostic logs on your PC. It does not automatically upload them or send publisher crash reports.
+
+## One-time setup count in GitHub releases
+
+In GitHub version 1.2.24, a new app setup displays a notice before sending a count. **Send a one-time setup count** is on by default and can be turned off for free at **Settings → Privacy**. The notice opens that page directly. Turning the count off does not change what you can do in the app. The app does not send a count on the first launch or count existing profiles when updating.
+
+If the setting is left on, the app makes one attempt to send an HTTPS request on a later launch. The only data ManyWins adds to the request is a freshly generated random receipt. This receipt is not an installation or device identifier and is not reused for later activity. Cloudflare processes connection data, including your IP address, to handle the request. The counter does not store IP addresses, location, account details, stream links, or app or Windows version. It retains a hash of the receipt briefly for duplicate prevention and removes expired hashes from the live database by hourly cleanup. Cloudflare database recovery copies may retain older snapshots for the database's recovery window. We keep the daily UTC totals to understand whether new setups open successfully and improve setup reliability. We do not use this count for advertising, campaign attribution, or tracking individuals.
+
+**Share optional usage statistics** is separate and remains off unless you choose to turn it on. In GitHub builds with this Privacy page, you can change it there; earlier builds may put it under **Settings → Diagnostics**.
 
 ## Microsoft Store adoption reporting
 
